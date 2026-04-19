@@ -1,0 +1,5 @@
+{
+  "name": "BIT Student Club Portal",
+  "description": "A comprehensive club management system for Bannari Amman Institute of Technology with Super Admin, Club Admin, and Student portals featuring event registration, attendance tracking via OTP, and automated reporting.",
+  "requestFramePermissions": []
+}
