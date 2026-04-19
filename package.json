@@ -1,15 +1,13 @@
 {
   "name": "bit-student-club-portal",
   "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "description": "BIT Student Club Portal - Full Stack",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "npm run start --prefix backend",
-    "build": "npm install --prefix backend && npm install --prefix frontend && npm run build --prefix frontend"
+    "start": "node backend/dist/index.js",
+    "build": "npm install --prefix backend && npm install --prefix frontend && npm run build --prefix frontend && npm run build --prefix backend",
+    "dev": "npm run dev --prefix backend"
   },
   "keywords": [],
   "author": "",
-  "license": "ISC",
-  "type": "commonjs"
+  "license": "ISC"
 }

@@ -1,7 +1,7 @@
 import React, { createContext, useContext, useState, useEffect, ReactNode } from 'react';
 import { User, Club, Event, Registration, Report, Announcement, Feedback, Reward, UserReward, MemberProgress } from './types';
 
-const API_BASE = 'http://localhost:5000/api';
+const API_BASE = window.location.hostname === 'localhost' ? 'http://localhost:5000/api' : '/api';
 
 // Global View Types to handle navigation from Sidebar
 export type DashboardView = 'dashboard' | 'events' | 'directory' | 'reports' | 'achievements' | 'schedule' | 'clubs' | 'members' | 'settings' | 'announcements' | 'users' | 'rewards';
